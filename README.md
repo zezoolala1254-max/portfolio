@@ -11,14 +11,16 @@ A single-page portfolio with a hero, about, grouped skills, projects (with the S
 ## Stack
 
 - HTML5, CSS3 and vanilla JavaScript in one file
-- No framework, no build step, no external fonts, icons or images
+- No framework, no build step, no external fonts or icon libraries
 - Works offline and on any static host
 
 ## Structure
 
 ```
 .
-├── index.html   # markup, styles and scripts
+├── index.html            # markup, styles and scripts
+├── smartmedwaste.png     # screenshot of the live SmartMedWaste app
+├── Ziad_Salah_Gad_CV.pdf # the CV served by the Download CV button
 └── README.md
 ```
 
